@@ -28,7 +28,6 @@
       line-height: 1.6;
     }
 
-    /* NAV */
     nav {
       position: fixed; top: 0; width: 100%; z-index: 100;
       background: rgba(10,10,15,0.85);
@@ -51,7 +50,6 @@
     }
     .nav-links a:hover { color: var(--text); }
 
-    /* HERO */
     .hero {
       min-height: 100vh;
       display: flex; align-items: center; justify-content: center;
@@ -128,7 +126,6 @@
     }
     .btn-outline:hover { border-color: var(--accent); transform: translateY(-1px); }
 
-    /* SECTIONS */
     section { padding: 5rem 2rem; max-width: 1000px; margin: 0 auto; }
 
     .section-label {
@@ -146,7 +143,6 @@
       margin-bottom: 3rem;
     }
 
-    /* SKILLS */
     .skills-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -184,7 +180,6 @@
       border: 1px solid rgba(124,58,237,0.2);
     }
 
-    /* PROJECTS */
     .projects-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -241,7 +236,6 @@
     }
     .project-links a:hover { opacity: 0.7; }
 
-    /* EXPERIENCE */
     .exp-list { display: flex; flex-direction: column; gap: 1.5rem; }
 
     .exp-card {
@@ -291,7 +285,6 @@
       font-size: 0.8rem;
     }
 
-    /* CONTACT */
     .contact-box {
       background: var(--card);
       border: 1px solid var(--border);
@@ -318,7 +311,6 @@
       display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;
     }
 
-    /* FOOTER */
     footer {
       text-align: center;
       padding: 2rem;
@@ -328,7 +320,6 @@
       font-family: 'Fira Code', monospace;
     }
 
-    /* RESPONSIVE */
     @media (max-width: 600px) {
       nav { padding: 1rem; }
       .nav-links { gap: 1rem; }
@@ -338,7 +329,6 @@
 </head>
 <body>
 
-<!-- NAV -->
 <nav>
   <span class="nav-logo">vaishali.dev</span>
   <ul class="nav-links">
@@ -349,7 +339,6 @@
   </ul>
 </nav>
 
-<!-- HERO -->
 <div class="hero">
   <div>
     <p class="hero-tag">// Full Stack Developer</p>
@@ -366,7 +355,6 @@
   </div>
 </div>
 
-<!-- SKILLS -->
 <section id="about">
   <p class="section-label">// what I work with</p>
   <h2 class="section-title">Skills & Technologies</h2>
@@ -414,7 +402,6 @@
       <div class="skill-tags">
         <span class="tag">Git</span>
         <span class="tag">GitHub</span>
-        <span class="tag">Docker</span>
         <span class="tag">Vercel</span>
         <span class="tag">Render</span>
       </div>
@@ -430,7 +417,6 @@
   </div>
 </section>
 
-<!-- PROJECTS -->
 <section id="projects">
   <p class="section-label">// things I have built</p>
   <h2 class="section-title">Projects & Assessments</h2>
@@ -448,8 +434,8 @@
         <span class="tag">JWT</span>
       </div>
       <div class="project-links">
-        <a href="https://github.com/vaishalichandane" target="_blank">↗ Live Demo</a>
-        <a href="https://github.com/vaishalichandane" target="_blank">↗ GitHub</a>
+        <a href="https://salon-booking-two-sable.vercel.app" target="_blank">↗ Live Demo</a>
+        <a href="https://github.com/vaishalichandane/salon-booking-website" target="_blank">↗ GitHub</a>
       </div>
     </div>
 
@@ -465,8 +451,8 @@
         <span class="tag">OpenRouteService</span>
       </div>
       <div class="project-links">
-        <a href="https://github.com/vaishalichandane" target="_blank">↗ Live Demo</a>
-        <a href="https://github.com/vaishalichandane" target="_blank">↗ GitHub</a>
+        <a href="https://spotter-trip-planner-seven.vercel.app" target="_blank">↗ Live Demo</a>
+        <a href="https://github.com/vaishalichandane/spotter-trip-planner" target="_blank">↗ GitHub</a>
       </div>
     </div>
 
@@ -481,14 +467,13 @@
         <span class="tag">DAG Validation</span>
       </div>
       <div class="project-links">
-        <a href="https://github.com/vaishalichandane" target="_blank">↗ GitHub</a>
+        <a href="https://github.com/vaishalichandane/vectorshift-frontend-assessment" target="_blank">↗ GitHub</a>
       </div>
     </div>
 
   </div>
 </section>
 
-<!-- EXPERIENCE -->
 <section id="experience">
   <p class="section-label">// where I have worked</p>
   <h2 class="section-title">Experience</h2>
@@ -497,7 +482,7 @@
     <div class="exp-card">
       <div class="exp-header">
         <h3>Web Development Intern</h3>
-        <span class="exp-date">Jan 2026 – Jun 2026</span>
+        <span class="exp-date">Jan 2026 – Jun 2026 · Full-time</span>
       </div>
       <p class="exp-company">Paarsh Infotech Pvt. Ltd. · Remote, India</p>
       <ul>
@@ -510,7 +495,7 @@
     <div class="exp-card">
       <div class="exp-header">
         <h3>Freelance Web Developer</h3>
-        <span class="exp-date">Mar 2026 – Apr 2026</span>
+        <span class="exp-date">Mar 2026 – Apr 2026 · Part-time, concurrent with internship</span>
       </div>
       <p class="exp-company">Rangresha Fine Art Institute · Remote, India</p>
       <ul>
@@ -522,7 +507,7 @@
     <div class="exp-card">
       <div class="exp-header">
         <h3>AI Voice Data Trainer</h3>
-        <span class="exp-date">Jan 2026 – Feb 2026</span>
+        <span class="exp-date">Jan 2026 – Feb 2026 · Part-time, concurrent with internship</span>
       </div>
       <p class="exp-company">Voices · Remote, India</p>
       <ul>
@@ -534,7 +519,6 @@
   </div>
 </section>
 
-<!-- CONTACT -->
 <section id="contact">
   <div class="contact-box">
     <h3>Let's Work Together</h3>
@@ -547,7 +531,6 @@
   </div>
 </section>
 
-<!-- FOOTER -->
 <footer>
   <p>// Built by Vaishali Chandane · 2026</p>
 </footer>
